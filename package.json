@@ -1,0 +1,24 @@
+{
+  "homepage": "https://github.com/sisayleule/Restaurant-Website-",
+  "name": "savoria-restaurant",
+  "version": "1.0.0",
+  "description": "Restaurant website with authentication and booking system",
+  "main": "server.js",
+  "scripts": {
+    "deploy": "gh-pages -d .",
+    "predeploy": ""
+  },
+  "keywords": ["restaurant", "booking", "authentication"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.0.0"
+  }
+}
